@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root {
+  --gradient-brand: linear-gradient(135deg, #1e3a5f 0%, #0f6e7a 100%);
+  --gradient-header: linear-gradient(135deg, #1e3a5f 0%, #0f6e7a 100%);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f8fafc; }
